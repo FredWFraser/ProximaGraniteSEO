@@ -784,6 +784,40 @@ main {
     }
 }
 
+/* FAQ Accordion */
+.faq-section .faq-item {
+    background-color: #222222;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.faq-section .faq-item summary {
+    color: #f5f5f5;
+    font-weight: 500;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.faq-section .faq-item summary:hover {
+    background-color: #303030;
+}
+
+.faq-section .faq-item summary:focus-visible {
+    outline: 2px solid #8ab4f8;
+    outline-offset: -2px;
+}
+
+.faq-section .faq-item[open] summary {
+    background-color: #303030;
+    border-bottom: 1px solid #444444;
+}
+
+.faq-section .faq-item p {
+    padding: 16px 20px;
+    margin: 0;
+}
 
 /* Media Queries */
 
