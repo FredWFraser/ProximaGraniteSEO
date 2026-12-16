@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Preconnects first -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <link rel="preload" href="/fonts/Exo2.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZXN8L90BZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+
+        gtag("config", "G-5ZXN8L90BZ");
+    </script>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+
+    <!-- Custom CSS -->
+    <link rel="preload" href="./css/style.css" as="style" />
+    <link rel="stylesheet" href="./css/style.css" fetchpriority="high" />
+
+    <!-- Optional preloads (only if fetched via JS) -->
+    <link rel="preload" href="./header.html" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="./footer.html" as="fetch" crossorigin="anonymous" />
+    <meta charset="UTF-8" />
+    <title>The Illusion of Website Traffic | A Technical SEO Case Study in Analytics Validation</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <meta name="description"
+        content="This article discusses the analysis of website traffic and the identification of automated traffic patterns." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="canonical" href="https://www.proximagranite.com/illusion-of-website-traffic.html" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:title"
+        content="The Illusion of Website Traffic | A Technical SEO Case Study in Analytics Validation" />
+    <meta property="og:description"
+        content="This article discusses the analysis of website traffic and the identification of automated traffic patterns." />
+    <meta property="og:image" content="https://www.proximagranite.com/images/logo_hi_res_630_by_630.webp" />
+    <meta property="og:url" content="https://www.proximagranite.com/illusion-of-website-traffic.html" />
+    <meta property="og:type" content="article" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title"
+        content="The Illusion of Website Traffic | A Technical SEO Case Study in Analytics Validation" />
+    <meta name="twitter:description"
+        content="This article discusses the analysis of website traffic and the identification of automated traffic patterns." />
+    <meta name="twitter:image" content="https://www.proximagranite.com/images/logo-highres-twitter.png" />
+
+    <script type="application/ld+json">
+                  {
+                    "@context": "https://schema.org",
+                    "@graph": [
+                      {
+                        "@type": "Organization",
+                        "@id": "https://www.proximagranite.com/#organization",
+                        "url": "https://www.proximagranite.com",
+                        "name": "Proxima Granite SEO",
+                        "logo": {
+                          "@type": "ImageObject",
+                          "url": "https://www.proximagranite.com/images/proxima-granite-seo-logo.avif",
+                          "width": 200,
+                          "height": 200
+                        },
+                        "sameAs": [
+                          "https://www.facebook.com/proxima.granite.seo/"
+                        ]
+                      },
+                      {
+                            "@type": "Person",
+                            "@id": "https://www.proximagranite.com/#fred-fraser",
+                            "name": "Fred Fraser",
+                            "sameAs": [
+                                "https://www.linkedin.com/in/frederickwfraser/"
+                            ],
+                            "worksFor": {
+                                "@id": "https://www.proximagranite.com/#organization"
+                            }
+                        },
+                      {
+                        "@type": "Article",
+                        "@id": "https://www.proximagranite.com/illusion-of-website-traffic.html#article",
+                        "url": "https://www.proximagranite.com/illusion-of-website-traffic.html",
+                        "headline": "The Illusion of Website Traffic | A Technical SEO Case Study in Analytics Validation",
+                        "description": "During a routine November website performance review, several metrics that seemed inconsistent with one another were identified.",
+                        "image": "https://www.proximagranite.com/images/traffic-quality-analytics-validation.webp",
+                        "author": {
+                                "@id": "https://www.proximagranite.com/#fred-fraser"
+                        },
+                        "publisher": {
+                          "@id": "https://www.proximagranite.com/#organization"
+                        },
+                        "datePublished": "2026-12-15T17:44:00-05:00",
+                        "dateModified": "2026-12-15T17:44:00-05:00",
+                        "mainEntityOfPage": {
+                          "@type": "WebPage",
+                          "@id": "https://www.proximagranite.com/illusion-of-website-traffic.html"
+                        }
+                        
+                      }
+                    ]
+                  }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.proximagranite.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Insights",
+            "item": "https://www.proximagranite.com/proxima-granite-seo-articles.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Illusion of Website Traffic | A Technical SEO Case Study in Analytics Validation",
+            "item": "https://www.proximagranite.com/illusion-of-website-traffic.html"
+          }
+        ]
+      }
+    </script>
+</head>
+
+<body>
+    <div id="header"></div>
+    <!-- Your main page content -->
+    <main class="content">
+        <!-- hero with image -->
+        <div class="px-4 py-2 my-2 text-center">
+            <h1 class="display-5 fw-bold mb-5">
+                The Illusion of Website Traffic
+            </h1>
+            <h2 class="fw-bold mb-5">
+                A Technical SEO Case Study in Analytics Validation by Fred Fraser
+            </h2>
+            <div class="col-lg-6 mx-auto">
+                <p class="lead mb-5">
+                    During a routine November website performance review, several metrics that seemed inconsistent with
+                    one another were identified.
+                </p>
+                <p class="lead mb-5">Website users were up 69.2%. This seems like a dream for a web developer with a
+                    fairly new website. My website is a little over one year old. I built it from scratch, not using a
+                    content delivery system such as WordPress or Squarespace that are very common. So why was this a
+                    problem?</p>
+                <p class="lead mb-5">
+                    Let's move on to engaged sessions. The reported change was up 19.4%. This is a huge difference in
+                    comparison to the number of users. Reported engagement time was down 64.6%. Also down were Google
+                    Search impressions and Google Search clicks.
+                </p>
+                <p class="lead mb-5">
+                    A substantial increase in website users, accompanied by deteriorating engagement and declining
+                    organic search visibility, raised questions about the quality and origin of the additional traffic.
+                    I questioned the data before drawing conclusions about website performance.
+                </p>
+                <div class="article-image1 mb-5">
+                    <img src="images/traffic-acquisition.webp" alt="GA4 traffic acquisition report for November 2026"
+                        class="img-fluid" width="2048" height="1264" loading="lazy" decoding="async">
+                    <p class="image-caption">
+                        Geographic analysis revealed that 78.1% of November's direct traffic originated from a single
+                        reported city, with an engagement rate of just 0.37%.
+                    </p>
+                </div>
+
+                <h3 class="fw-bold mb-5">
+                    Discovery and Investigation
+                </h3>
+                <p class="lead mb-5">
+                    During my first session, I examined seven aspects of my November GA4 (Google Analytics) data:
+                </p>
+                <div class="lead mb-5 text-center">
+                    <ul class="service-list d-inline-block text-start">
+                        <li>Traffic acquisition channels</li>
+                        <li>Visitor engagement</li>
+                        <li>Geographic distribution by country</li>
+                        <li>Geographic distribution by city</li>
+                        <li>Browser distribution</li>
+                        <li>Correlation between geography and browser characteristics</li>
+                        <li>Landing page distribution</li>
+                    </ul>
+                </div>
+                <p class="lead mb-5">
+                    Each test narrowed the investigation until I isolated a highly unusual traffic pattern attributed to
+                    Council Bluffs, Iowa.
+                </p>
+                <p class="lead mb-5">
+                    I also discovered an unusual distribution of reported browsers, including Internet Explorer,
+                    SeaMonkey and Nokia Browser.
+                </p>
+                <div class="article-image1 mb-5">
+                    <img src="images/traffic-acquisition-browsers.webp"
+                        alt="GA4 browser breakdown of suspicious Direct traffic from Council Bluffs" class="img-fluid"
+                        width="2048" height="1111" loading="lazy" decoding="async">
+                    <p class="image-caption">
+                        Further investigation revealed an unusual distribution of reported brower types, strengthening
+                        the hypothesis of automated traffic.
+                    </p>
+                </div>
+                <p class="lead mb-5">
+                    Every session associated with those three browser categories was attributed to Council Bluffs.
+                </p>
+                <p class="lead mb-5">
+                    <strong>Conclusion:</strong> The combined evidence strongly suggests automated traffic, potentially
+                    involving rotating or spoofed browser user-agent strings.
+                </p>
+                <h3 class="fw-bold mb-5">
+                    December 9 — Regression testing
+                </h3>
+                <p class="lead mb-5">
+                    I investigated whether the November anomaly was an isolated incident or a recurring pattern.
+                </p>
+                <p class="lead mb-5">
+                    I compared the month of November to December 1-8. Suspicious sessions were 271 and 37. Suspicious
+                    sessions per day were 9.08 and 4.63. Average engagement time was 0 seconds alarmingly. In the
+                    combined investigation period from November 1 through December 8 there were 308 suspicious sessions
+                    with only one engaged session. The anomaly was now reproducible across two reporting periods.
+                </p>
+                <h3 class="fw-bold mb-5">
+                    December 10 — Data validation and software QA
+                </h3>
+                <p class="lead mb-5">
+                    This day's investigation added another dimension to the story.
+                </p>
+                <p class="lead mb-5">
+                    When I attempted to exclude the suspicious traffic in Looker Studio, my expected and actual results
+                    differed. Original sessions were 371, Council Bluff's direct sessions were 271 and expected
+                    remaining sessions by subtraction were 100.
+                </p>
+                <h3 class="fw-bold mb-5">
+                    The Most Compelling Finding
+                </h3>
+                <p class="lead mb-5">
+                    According to original reporting, November website engagement rate was 10.51%. After geographic
+                    exclusion, my engagement rate was a staggering 38.38%. That is 3.65 time higher. Without changing a
+                    single line of website code, rewriting content or launching a marketing campaign, I arrived at a
+                    substantially different interpretation of my website performance.
+                </p>
+                <div class="article-image1 mb-5">
+                    <img src="images/traffic-quality-analytics-validation.webp"
+                        alt="Looker Studio dashboard comparing original and adjusted GA4 website traffic and engagement rates for November 2026"
+                        class="img-fluid" width="1836" height="1334" loading="lazy" decoding="async">
+                    <p class="image-caption">
+                        November 2026 website traffic before and after filtering out suspicious traffic. The reported
+                        engagement rate rises from 10.51% to 38.38%, showing how unusual traffic patterns can give us a
+                        misleading picture of website performance.
+                    </p>
+                </div>
+                <p class="lead mb-5">
+                    I didn't improve actual visitor engagement. I improved my understanding of the data. Before using
+                    data to make business decisions, establish whether that data is accurate and worthy of your trust.
+                </p>
+                <p class="lead mb-5">
+                    <strong>Fred Fraser</strong> is the owner/operator of Proxima Granite SEO.
+                    He is an SEO strategist, consultant, working with SaaS, B2B,
+                    tech startups and growing organizations to get seen in Google and AI.
+                    Explore his <a href="seo-services-new-hampshire.html">technical SEO
+                        services</a>, including website audits, technical diagnostics,
+                    and implementation support.
+                    Learn more <a href="about-proxima-granite.html">about Fred</a>
+                    and check out his
+                    <a href="https://www.linkedin.com/in/frederickwfraser/" target="_blank" rel="noopener">LinkedIn
+                        profile.</a>
+                </p>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <!-- Your include.js script -->
+    <script src="js/include.js" defer></script>
+    <!-- <script
+      src="//code.tidio.co/p1gyyyytvfe0wtp22kzjaktz80opyui1.js"
+      async
+    ></script> -->
+
+    <!-- Floating Chat Button -->
+    <style>
+        #chat-trigger {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #344973;
+            background: linear-gradient(to right, #E4E5E6, #222225);
+            color: #ffffff;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 18px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 9999;
+        }
+    </style>
+
+    <button id="chat-trigger">💬 Chat with us</button>
+
+    <script>
+        document
+            .getElementById("chat-trigger")
+            .addEventListener("click", function () {
+                if (window.tidioChatApi) {
+                    window.tidioChatApi.open();
+                    return;
+                }
+
+                var tidioScript = document.createElement("script");
+                tidioScript.src =
+                    "//code.tidio.co/p1gyyyytvfe0wtp22kzjaktz80opyui1.js"; // replace with your actual Tidio key
+                tidioScript.async = true;
+                document.body.appendChild(tidioScript);
+
+                this.style.display = "none"; // optional: hide button after loading
+            });
+    </script>
+    <!-- end new chat button code -->
+</body>
+
+</html>
